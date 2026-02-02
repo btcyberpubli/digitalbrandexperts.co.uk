@@ -32,7 +32,7 @@ const CONFIG = {
   
   // Company Registration
   companyRegistration: {
-    companyNumber: '13142857',
+    companyNumber: '73110',
     companyHouseURL: 'https://beta.companieshouse.gov.uk',
     businessType: 'Limited Company',
     incorporationDate: '2019'
@@ -58,3 +58,4 @@ function getBusinessName() {
 function getBusinessAddress() {
   return CONFIG.businessAddress;
 }
+
