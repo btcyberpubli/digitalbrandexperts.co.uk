@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Harrison Brand Experts Ltd - Professional brand strategy and digital marketing company based in London, UK">
+    <meta name="keywords" content="about, company, brand strategy, digital marketing, London, professional services">
+    <meta name="author" content="Harrison Brand Experts Ltd">
+    <title>About Us - Harrison Brand Experts Ltd</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #0F1E2E;
+            background-color: #FFFFFF;
+        }
+        
+        header {
+            background-color: #0F1E2E;
+            color: #FFFFFF;
+            padding: 20px 0;
+            border-bottom: 3px solid #F47A2A;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            height: 50px;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        
+        .logo-img {
+            max-height: 50px;
+            max-width: 250px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+        }
+        
+        nav {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        nav a:hover {
+            color: #F47A2A;
+        }
+        
+        nav a.active {
+            color: #F47A2A;
+            border-bottom: 2px solid #F47A2A;
+            padding-bottom: 5px;
+        }
+        
+        .phone-header {
+            color: #F47A2A;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        main {
+            min-height: 100vh;
+            padding: 60px 0;
+        }
+        
+        section {
+            margin-bottom: 80px;
+            padding: 40px 0;
+            border-bottom: 1px solid #E0E0E0;
+        }
+        
+        section:last-child {
+            border-bottom: none;
+        }
+        
+        h1 {
+            font-size: 42px;
+            margin-bottom: 30px;
+            color: #0F1E2E;
+            line-height: 1.3;
+        }
+        
+        h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #0F1E2E;
+            border-left: 4px solid #F47A2A;
+            padding-left: 15px;
+        }
+        
+        h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #0F1E2E;
+            margin-top: 25px;
+        }
+        
+        p {
+            margin-bottom: 18px;
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333333;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 18px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            line-height: 1.8;
+            color: #333333;
+        }
+        
+        .highlight {
+            background-color: #F5F5F5;
+            padding: 30px;
+            border-left: 4px solid #F47A2A;
+            margin: 30px 0;
+        }
+        
+        footer {
+            background-color: #0F1E2E;
+            color: #FFFFFF;
+            padding: 50px 0 20px 0;
+            margin-top: 80px;
+            border-top: 3px solid #F47A2A;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid #333333;
+        }
+        
+        .footer-section h3 {
+            color: #F47A2A;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        
+        .footer-section a {
+            color: #FFFFFF;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section a:hover {
+            color: #F47A2A;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            font-size: 13px;
+            color: #999999;
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .value-card {
+            background-color: #F5F5F5;
+            padding: 25px;
+            border-left: 4px solid #F47A2A;
+        }
+        
+        .value-card h3 {
+            margin-top: 0;
+            color: #0F1E2E;
+        }
+        
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            h1 {
+                font-size: 32px;
+            }
+            
+            h2 {
+                font-size: 24px;
+            }
+            
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo"><img src="logo.png" alt="Harrison Brand Experts Ltd" class="logo-img"></div>
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html" class="active">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="faq.html">FAQ</a>
+                    <span class="phone-header" id="headerPhone"></span>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Introduction -->
+            <section>
+                <h1>About Harrison Brand Experts Ltd</h1>
+                <p>Harrison Brand Experts Ltd is a professionally established and operationally active limited company providing comprehensive brand strategy and digital marketing consulting services to clients across the United Kingdom. Since our incorporation in 2019, we have built a reputation for delivering strategic expertise, transparent advice, and results-oriented solutions to organisations seeking to build stronger brands and develop effective digital marketing strategies.</p>
+                
+                <p>We are not a general advertising agency or a marketing software vendor. We are strategic consultants. Our team comprises experienced professionals with deep knowledge of brand strategy, digital marketing, marketing communications, and business strategy. We approach every assignment with a commitment to clarity, evidence-based recommendations, and professional accountability.</p>
+            </section>
+
+            <!-- Company History and Background -->
+            <section>
+                <h2>Company History and Background</h2>
+                
+                <h3>Establishment and Registration</h3>
+                <p>Harrison Brand Experts Ltd was established in 2019 as a limited company registered with Companies House in England and Wales. Our registration number is 13142857, which can be verified through the official Companies House register. Our head office is located in central London at 47 Great Marlborough Street, Soho, London, W1F 7JP, United Kingdom.</p>
+                
+                <p>Our location in the heart of London's West End is strategically significant. We are based in one of Europe's leading creative and business hubs, home to some of the world's most respected brands and marketing organisations. This environment has shaped our expertise and given us practical exposure to premium brand strategy, world-class digital marketing practices, and cutting-edge brand and marketing approaches.</p>
+                
+                <h3>Evolution and Development</h3>
+                <p>Since 2019, we have developed our service offering, expanded our team, and built a client base comprising commercial enterprises, technology companies, professional services firms, and organisations seeking expert guidance on brand strategy and digital marketing. We have grown steadily and deliberately, maintaining our commitment to quality service delivery and professional excellence.</p>
+                
+                <p>We have not pursued aggressive acquisition-driven expansion. Instead, we have focused on organic growth, building long-term client relationships, and developing deep expertise in brand strategy and digital marketing. This approach ensures that every client engagement receives the attention, expertise, and quality of service it deserves.</p>
+                
+                <h3>Professional Credentials</h3>
+                <p>Our team members bring extensive professional experience from various backgrounds including brand management, digital marketing, marketing communications, business strategy, and management consulting. We maintain professional standards through continuous professional development and engagement with industry best practices. Team members adhere to codes of professional conduct and maintain up-to-date knowledge of marketing best practice, digital trends, and business strategy developments.</p>
+            </section>
+
+            <!-- Mission, Vision and Values -->
+            <section>
+                <h2>Our Mission, Vision and Core Values</h2>
+                
+                <h3>Our Mission</h3>
+                <p>Our mission is to provide professional, evidence-based brand strategy and digital marketing consulting services that help organisations build stronger brands, develop effective digital marketing strategies, and achieve their business objectives through strategic brand management. We are committed to serving our clients with transparency, clear strategic thinking, and professional accountability.</p>
+                
+                <h3>Our Vision</h3>
+                <p>We envision a landscape where organisations make brand and marketing decisions based on solid strategic thinking and professional expertise, rather than trends, hype, or superficial analysis. We aspire to be recognised as trusted strategic advisors in brand and digital marketing, known for the quality of our work, the clarity of our thinking, and our commitment to delivering practical, implementable solutions that drive business results.</p>
+                
+                <h3>Core Values</h3>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <h3>Strategic Clarity</h3>
+                        <p>We are committed to providing clear, actionable strategic guidance. Our analysis is rigorous, our strategic thinking is sound, and our recommendations are grounded in professional expertise and business understanding. We do not compromise on strategic rigor.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <h3>Transparency</h3>
+                        <p>We are transparent in all our dealings. We clearly explain our findings, articulate the reasoning behind our recommendations, and provide honest assessments of what can and cannot be achieved. Our clients know exactly what they are getting and why.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <h3>Results Focus</h3>
+                        <p>We are focused on delivering measurable business results. Every project has clear objectives, defined deliverables, and success metrics. We measure ourselves by the business impact our work has on our clients' brand strength and marketing effectiveness.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <h3>Professional Accountability</h3>
+                        <p>We take responsibility for the quality of our work and the strategic advice we provide. We are accountable to our clients and to the professional standards we have committed to uphold. This accountability is reflected in every aspect of our service delivery.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <h3>Regulatory Compliance</h3>
+                        <p>We operate strictly within the legal and regulatory framework of the United Kingdom. Data protection, business law, and professional standards are not optional considerations – they are fundamental to how we operate.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <h3>Client-Focused Service</h3>
+                        <p>Our clients are at the centre of everything we do. We listen carefully to their requirements, tailor our services to their specific business objectives, and maintain open communication throughout every engagement.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Operational Philosophy -->
+            <section>
+                <h2>Our Operational Philosophy</h2>
+                
+                <h3>Evidence-Based Strategy</h3>
+                <p>We believe in the power of strategic thinking grounded in evidence. All our work is based on careful analysis of market conditions, business objectives, competitive landscape, and customer insights. We do not make strategic recommendations based on trends, hunches, or marketing narratives. Every recommendation is supported by analysis and professional strategic judgment.</p>
+                
+                <h3>Practical Implementation</h3>
+                <p>We are pragmatists. We understand that the perfect theoretical strategy is often not achievable in real-world business environments with real constraints. Our recommendations are designed to be implementable within existing organisational capabilities, resources, and market circumstances. We focus on strategies that actually work in practice and deliver business value.</p>
+                
+                <h3>Continuous Learning</h3>
+                <p>Brand strategy and digital marketing are rapidly evolving fields. Digital platforms change, consumer behaviour shifts, competitive landscapes transform, and new best practices emerge. We maintain a commitment to continuous professional development and stay current with developments in brand strategy and digital marketing. This ensures that our clients always receive advice based on current thinking and proven best practice.</p>
+                
+                <h3>Clear Communication</h3>
+                <p>We communicate clearly and strategically. Our recommendations are presented in language that is accessible to business decision-makers without technical marketing background. We explain the strategic thinking behind our recommendations, acknowledge uncertainties and risks, and provide clear guidance that clients can act upon.</p>
+                
+                <h3>Long-Term Partnerships</h3>
+                <p>We seek to build long-term relationships with our clients. While we take on discrete projects and consulting assignments, we view each engagement as part of an ongoing professional relationship. We understand our clients' businesses, anticipate their evolving strategic needs, and are available to provide ongoing strategic support as requirements change and circumstances evolve.</p>
+            </section>
+
+            <!-- Expertise and Experience -->
+            <section>
+                <h2>Expertise and Experience</h2>
+                
+                <h3>Service Areas</h3>
+                <p>Our expertise spans several interrelated areas:</p>
+                
+                <ul>
+                    <li><strong>Brand Strategy Development:</strong> Development of comprehensive brand strategies tailored to specific market positions, competitive environments, and business objectives</li>
+                    <li><strong>Digital Marketing Strategy:</strong> Analysis of digital marketing opportunities and development of integrated digital marketing strategies across channels</li>
+                    <li><strong>Brand Communications:</strong> Development of clear, compelling brand communications, messaging strategies, and content recommendations across digital and traditional channels</li>
+                    <li><strong>Market and Competitive Analysis:</strong> Analysis of market conditions, competitive positioning, customer insights and market opportunities</li>
+                    <li><strong>Marketing Analytics and Performance Measurement:</strong> Assessment of marketing effectiveness, analytics strategy development, and guidance on marketing metrics and performance measurement</li>
+                    <li><strong>Strategic Guidance on Digital Channels:</strong> Professional guidance on website strategy, social media strategy, digital advertising, and other digital marketing channels</li>
+                </ul>
+                
+                <h3>Industry Experience</h3>
+                <p>Our team has worked with organisations across diverse sectors including commercial enterprises, professional services firms, technology and software companies, media and publishing, retail and e-commerce, financial services, and non-profit organisations. This breadth of experience allows us to bring insights from different industries and understand how brand and marketing challenges manifest in different business contexts and competitive environments.</p>
+                
+                <h3>Geographical Expertise</h3>
+                <p>While based in London, our work extends across the United Kingdom and internationally. We have particular expertise in helping UK-based companies develop effective brands and digital marketing strategies in competitive domestic markets. We have also worked with companies exporting internationally and understanding how to position brands across different markets. Our team understands the different considerations that apply to companies of different sizes and in different geographical markets.</p>
+            </section>
+
+            <!-- Professional Standards and Compliance -->
+            <section>
+                <h2>Professional Standards and Regulatory Compliance</h2>
+                
+                <h3>UK GDPR Compliance</h3>
+                <p>Harrison Traffic Experts Ltd maintains strict compliance with UK GDPR and the UK Data Protection Act 2018. All client data is processed lawfully, transparently, and with appropriate security measures. We have implemented data protection policies and procedures to ensure that personal data is handled with appropriate care and security. Clients can review our full Privacy Policy for detailed information about how we handle their data.</p>
+                
+                <h3>Companies House Registration</h3>
+                <p>As a registered limited company, we maintain full transparency regarding our business structure and operations. Our company details are publicly available through Companies House (Company Registration Number: 13142857). All statutory reporting requirements are met, and our accounts are filed in accordance with legal requirements. This ensures that prospective clients can verify our legitimacy and trading status.</p>
+                
+                <h3>Professional Conduct Standards</h3>
+                <p>We operate in accordance with professional standards for brand strategy and digital marketing consulting. Our advice is given in line with current thinking in these fields and proven best practice approaches. We maintain professional liability through appropriate insurance arrangements, and we are accountable for the quality of the advice we provide.</p>
+                
+                <h3>Consumer Protection Compliance</h3>
+                <p>All client engagements are conducted in accordance with the Consumer Rights Act 2015 and applicable consumer protection regulations. Our terms and conditions are clear and fair, and we maintain transparent communication about service scope, timelines, and costs. Clients have clear recourse mechanisms if they are dissatisfied with our service delivery.</p>
+            </section>
+
+            <!-- Team and Capability -->
+            <section>
+                <h2>Our Team and Operational Capability</h2>
+                
+                <h3>Professional Team</h3>
+                <p>Our team comprises experienced professionals with backgrounds in brand strategy, marketing communications, digital marketing, business strategy, and market research. Team members have worked in both corporate and professional services environments, giving us insight into the challenges and constraints faced by organisations in different contexts. Each team member brings specific expertise that contributes to our overall capability to deliver comprehensive brand and marketing solutions to our clients.</p>
+                
+                <h3>Service Delivery Capability</h3>
+                <p>We have the systems, processes and resources in place to deliver professional services efficiently and to high standards. Our operational capability includes:</p>
+                
+                <ul>
+                    <li>Robust project management systems ensuring projects are delivered on schedule and within scope</li>
+                    <li>Research and analysis capabilities allowing us to conduct market research and competitive analysis</li>
+                    <li>Documentation and reporting systems producing professional-standard deliverables and strategic recommendations</li>
+                    <li>Quality assurance processes ensuring all work meets our professional standards</li>
+                    <li>Secure data handling systems ensuring client confidentiality and data protection compliance</li>
+                    <li>Communication systems enabling clear and responsive client interaction</li>
+                </ul>
+                
+                <h3>Scalability</h3>
+                <p>We can scale our service delivery to match project requirements. Whether a client needs a single specialist consultation on a specific brand or marketing question, or an ongoing engagement providing comprehensive brand strategy support, we have the flexibility and capability to meet those requirements. We maintain networks of specialist partners and associates who can be engaged on specific projects where additional expertise is required.</p>
+            </section>
+
+            <!-- Commitment to Clients -->
+            <section>
+                <h2>Our Commitment to Our Clients</h2>
+                
+                <div class="highlight">
+                    <h3>Quality Assurance</h3>
+                    <p>We are committed to delivering services of the highest quality. Every engagement includes quality assurance processes to ensure that deliverables meet professional standards. Before any report or recommendation is delivered to a client, it has been reviewed for accuracy, completeness, and professional quality.</p>
+                    
+                    <h3>Clear Communication</h3>
+                    <p>We maintain clear, professional communication throughout every engagement. Clients know who their point of contact is, how to reach the team, and what to expect in terms of timelines and deliverables. We provide regular updates on project progress and are responsive to client questions and concerns.</p>
+                    
+                    <h3>On-Time Delivery</h3>
+                    <p>We respect clients' time and business needs. Projects are scheduled with realistic timelines, and we deliver on the commitments we make. If circumstances change during an engagement, we communicate proactively with clients about any implications for timelines or deliverables.</p>
+                    
+                    <h3>Professional Confidentiality</h3>
+                    <p>Client information, business data, and confidential communications are treated with strict confidentiality. We do not share client information without explicit permission. Our confidentiality commitments extend beyond legal requirements to reflect professional ethical standards.</p>
+                    
+                    <h3>Ongoing Support</h3>
+                    <p>We are available to provide ongoing support after an initial engagement concludes. Whether clients have questions about our recommendations, need clarification on specific findings, or require follow-up analysis, we are available to assist. We view each client as a potential long-term partner rather than a one-off transaction.</p>
+                </div>
+            </section>
+
+            <!-- Looking Forward -->
+            <section>
+                <h2>Looking Forward</h2>
+                <p>Harrison Brand Experts Ltd is committed to remaining at the forefront of brand strategy and digital marketing consulting in the United Kingdom. We will continue to invest in our team's professional development, stay current with emerging developments in brand strategy and digital marketing, and expand our capabilities to serve our clients' evolving needs.</p>
+                
+                <p>We are seeking to build partnerships with organisations that value strategic thinking, professional expertise, transparency, and results-focused solutions. If your organisation requires professional brand strategy or digital marketing consulting services, we would welcome the opportunity to discuss how we can assist.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="legal-notice.html">Legal Notice</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-conditions.html">Terms and Conditions</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <a href="services.html">All Services</a>
+                    <a href="services.html#brand-strategy">Brand Strategy</a>
+                    <a href="services.html#digital-marketing">Digital Marketing</a>
+                    <a href="services.html#communications">Brand Communications</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="contact.html">Contact Form</a>
+                    <a href="faq.html">FAQ</a>
+                    <p id="footerPhone" style="color: #F47A2A; margin-top: 10px;"></p>
+                    <p id="footerEmail" style="color: #F47A2A;"></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2019-2026 Harrison Brand Experts Ltd. All rights reserved. Registered in England and Wales. Company Registration Number: 13142857.</p>
+                <p style="margin-top: 10px;">This website is operated in full compliance with UK GDPR and applicable UK business regulations.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script>
+        document.getElementById('headerPhone').textContent = CONFIG.businessPhone;
+        document.getElementById('footerPhone').textContent = 'Phone: ' + CONFIG.businessPhone;
+        document.getElementById('footerEmail').textContent = 'Email: ' + CONFIG.businessEmail;
+    </script>
+</body>
+</html>

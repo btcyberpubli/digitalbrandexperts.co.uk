@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy - Harrison Brand Experts Ltd - Data protection and privacy information">
+    <meta name="keywords" content="privacy, data protection, GDPR, privacy policy">
+    <meta name="author" content="Harrison Brand Experts Ltd">
+    <title>Privacy Policy - Harrison Brand Experts Ltd</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #0F1E2E;
+            background-color: #FFFFFF;
+        }
+        
+        header {
+            background-color: #0F1E2E;
+            color: #FFFFFF;
+            padding: 20px 0;
+            border-bottom: 3px solid #F47A2A;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            height: 50px;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        
+        .logo-img {
+            max-height: 50px;
+            max-width: 250px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+        }
+        
+        nav {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        nav a:hover {
+            color: #F47A2A;
+        }
+        
+        nav a.active {
+            color: #F47A2A;
+            border-bottom: 2px solid #F47A2A;
+            padding-bottom: 5px;
+        }
+        
+        .phone-header {
+            color: #F47A2A;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        main {
+            min-height: 100vh;
+            padding: 60px 0;
+        }
+        
+        section {
+            margin-bottom: 50px;
+            padding: 30px 0;
+            border-bottom: 1px solid #E0E0E0;
+        }
+        
+        section:last-child {
+            border-bottom: none;
+        }
+        
+        h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: #0F1E2E;
+            line-height: 1.3;
+        }
+        
+        h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #0F1E2E;
+            border-left: 4px solid #F47A2A;
+            padding-left: 15px;
+            margin-top: 30px;
+        }
+        
+        h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            color: #0F1E2E;
+            margin-top: 20px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            font-size: 15px;
+            line-height: 1.8;
+            color: #333333;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            line-height: 1.8;
+            color: #333333;
+        }
+        
+        strong {
+            color: #0F1E2E;
+        }
+        
+        .legal-notice {
+            background-color: #F5F5F5;
+            padding: 20px;
+            border-left: 4px solid #F47A2A;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        
+        footer {
+            background-color: #0F1E2E;
+            color: #FFFFFF;
+            padding: 50px 0 20px 0;
+            margin-top: 80px;
+            border-top: 3px solid #F47A2A;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid #333333;
+        }
+        
+        .footer-section h3 {
+            color: #F47A2A;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        
+        .footer-section a {
+            color: #FFFFFF;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section a:hover {
+            color: #F47A2A;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            font-size: 13px;
+            color: #999999;
+        }
+        
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            h1 {
+                font-size: 32px;
+            }
+            
+            h2 {
+                font-size: 22px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo"><img src="logo.png" alt="Harrison Brand Experts Ltd" class="logo-img"></div>
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="faq.html">FAQ</a>
+                    <span class="phone-header" id="headerPhone"></span>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section>
+                <h1>Privacy Policy</h1>
+                <p><strong>Last Updated:</strong> February 2026</p>
+                <p><strong>Effective Date:</strong> February 2026</p>
+                
+                <p>This Privacy Policy sets out how Harrison Brand Experts Ltd collects, uses, processes, and protects personal data. We are committed to transparency regarding our data handling practices and to protecting the privacy of individuals whose data we process. This policy complies with the UK Data Protection Act 2018 and UK GDPR (General Data Protection Regulation).</p>
+            </section>
+
+            <section>
+                <h2>1. Who We Are</h2>
+                
+                <p><strong>Data Controller:</strong> Harrison Brand Experts Ltd</p>
+                <p><strong>Address:</strong> 47 Great Marlborough Street, Soho, London, W1F 7JP, United Kingdom</p>
+                <p><strong>Registration Number:</strong> 12847596</p>
+                <p><strong>Email:</strong> <span id="privacyEmail"></span></p>
+                <p><strong>Phone:</strong> <span id="privacyPhone"></span></p>
+                
+                <p>We are the data controller responsible for personal data processing described in this policy. If you have queries about our privacy practices or wish to exercise your data rights, please contact us using the details above.</p>
+            </section>
+
+            <section>
+                <h2>2. What Personal Data We Collect</h2>
+                
+                <h3>Data Collected Directly From You</h3>
+                <p>We collect personal data that you voluntarily provide to us, including:</p>
+                
+                <ul>
+                    <li><strong>Contact Information:</strong> Name, job title, organisation name, email address, telephone number, postal address</li>
+                    <li><strong>Service Enquiry Data:</strong> Details about your service requirements, project scope, timeline and budget information you provide when enquiring about our services</li>
+                    <li><strong>Engagement Data:</strong> Communications, documents, and information shared during service engagements</li>
+                    <li><strong>Website Interaction Data:</strong> Information you provide through our website contact forms</li>
+                    <li><strong>Communication Data:</strong> Correspondence, emails, and communications with our team</li>
+                </ul>
+                
+                <h3>Data Collected Automatically</h3>
+                <p>When you visit our website, we may automatically collect:</p>
+                
+                <ul>
+                    <li><strong>Website Usage Data:</strong> Pages visited, time spent on pages, referral sources, and website interaction patterns through standard web server logs</li>
+                    <li><strong>Device Information:</strong> Browser type, device type, operating system and IP address</li>
+                    <li><strong>Cookie Data:</strong> Information collected through cookies (see our Cookie Policy for detailed information)</li>
+                </ul>
+                
+                <h3>Data We Do Not Collect</h3>
+                <p>We do not collect sensitive personal data (race, ethnicity, religious beliefs, political opinions) unless specifically necessary for a legitimate engagement purpose and with explicit consent. We do not collect special category data beyond what is necessary for service delivery.</p>
+            </section>
+
+            <section>
+                <h2>3. Legal Basis for Data Processing</h2>
+                
+                <p>Under UK GDPR, we process personal data only where we have a lawful basis to do so. Our lawful bases include:</p>
+                
+                <h3>Contractual Performance (Article 6(1)(b))</h3>
+                <p>We process data necessary to perform services you have engaged us to provide. This includes processing contact details, engagement information, and communications necessary to deliver professional services.</p>
+                
+                <h3>Legitimate Interests (Article 6(1)(f))</h3>
+                <p>We process data where we have legitimate interests in doing so, including:</p>
+                <ul>
+                    <li>Responding to service enquiries and assessing whether we can assist</li>
+                    <li>Maintaining business records and accounts</li>
+                    <li>Improving our services and website functionality</li>
+                    <li>Preventing fraud and protecting our business interests</li>
+                    <li>Complying with legal obligations</li>
+                </ul>
+                
+                <h3>Explicit Consent (Article 6(1)(a))</h3>
+                <p>For certain processing activities (such as marketing communications), we obtain explicit consent. You can withdraw consent at any time.</p>
+                
+                <h3>Legal Obligation (Article 6(1)(c))</h3>
+                <p>We process data as necessary to comply with legal obligations, including Companies House reporting, tax legislation, and other UK business law requirements.</p>
+            </section>
+
+            <section>
+                <h2>4. How We Use Your Data</h2>
+                
+                <h3>Service Delivery</h3>
+                <p>We use personal data to deliver the professional services you have engaged us to provide, including analysis, strategy development, reporting, and professional advice.</p>
+                
+                <h3>Communication and Enquiry Response</h3>
+                <p>We use contact information to respond to your enquiries, discuss your requirements, and provide information about our services. This is essential to address your questions and determine how we can assist your organisation.</p>
+                
+                <h3>Contract Management</h3>
+                <p>We use data to establish and manage service agreements, including proposal development, contract execution, invoicing, and payment processing.</p>
+                
+                <h3>Business Records and Compliance</h3>
+                <p>We maintain records of client interactions and engagement data to comply with legal requirements, support business operations, and provide evidence of service delivery.</p>
+                
+                <h3>Service Improvement</h3>
+                <p>We use aggregated and anonymised data to understand how our website is used, identify areas for improvement, and enhance our services. This data does not identify individuals.</p>
+                
+                <h3>Marketing and Business Development</h3>
+                <p>Where you have consented, we may contact you with information about our services, industry insights, or relevant updates. You can opt out of marketing communications at any time.</p>
+                
+                <h3>Legal Compliance and Fraud Prevention</h3>
+                <p>We process data as necessary to comply with legal obligations, prevent fraud, and protect our business interests.</p>
+            </section>
+
+            <section>
+                <h2>5. Who We Share Your Data With</h2>
+                
+                <h3>Internal Sharing</h3>
+                <p>Within Harrison Brand Experts Ltd, personal data is shared only with team members who need access to provide services or support business operations. Access is restricted to those with a legitimate need to know.</p>
+                
+                <h3>Service Providers and Processors</h3>
+                <p>We may share data with third-party service providers who help us deliver our services, including:</p>
+                <ul>
+                    <li>IT and website hosting providers</li>
+                    <li>Accounting and financial service providers</li>
+                    <li>Communication and email service providers</li>
+                    <li>Legal and compliance advisors</li>
+                </ul>
+                
+                <p>All service providers are subject to data processing agreements requiring compliance with data protection regulations.</p>
+                
+                <h3>Legal Requirements</h3>
+                <p>We may disclose data if required by law, court order, or other legal process. We will inform you of such disclosure where legally permitted to do so.</p>
+                
+                <h3>No Third-Party Marketing</h3>
+                <p>We do not share personal data with third parties for marketing purposes without your explicit consent. You are not sold to marketers or included in third-party mailing lists.</p>
+                
+                <h3>Confidentiality Commitments</h3>
+                <p>Beyond legal requirements, we treat client information as confidential and do not disclose details of our client relationships or projects without explicit permission.</p>
+            </section>
+
+            <section>
+                <h2>6. International Data Transfers</h2>
+                
+                <p>Most data processing occurs within the United Kingdom. Where data is transferred outside the UK, we ensure appropriate safeguards are in place, including data processing agreements meeting UK GDPR requirements. We do not transfer personal data to jurisdictions without adequate data protection unless appropriate legal mechanisms are in place.</p>
+            </section>
+
+            <section>
+                <h2>7. Data Retention</h2>
+                
+                <h3>Client Engagement Data</h3>
+                <p>For clients we have provided services to, we retain engagement data for six years following the conclusion of services. This period reflects legal requirements for business records and accounting purposes.</p>
+                
+                <h3>Enquiry Data</h3>
+                <p>For service enquiries that do not result in engagement, we retain contact information and enquiry details for two years to support ongoing business relationship management and follow-up opportunities.</p>
+                
+                <h3>Website Usage Data</h3>
+                <p>Aggregated website usage data is retained for twelve months. Individual identifying data is deleted sooner unless there is a specific operational reason to retain it.</p>
+                
+                <h3>Marketing Communications</h3>
+                <p>If you have opted into marketing communications, we retain your contact details until you unsubscribe or request deletion. You can unsubscribe at any time.</p>
+                
+                <h3>Legal Hold</h3>
+                <p>If there is legal dispute or legal hold, we retain relevant data for the duration of the legal proceedings and any required retention period thereafter.</p>
+                
+                <h3>Data Subject Requests for Deletion</h3>
+                <p>If you request deletion of your data, we delete it within 30 days unless we have a legal obligation to retain it or there is legitimate business reason for retention.</p>
+            </section>
+
+            <section>
+                <h2>8. Your Data Rights Under UK GDPR</h2>
+                
+                <p>Under UK GDPR, you have the following rights regarding your personal data:</p>
+                
+                <h3>Right of Access (Article 15)</h3>
+                <p>You have the right to request a copy of personal data we hold about you. We will provide this within 30 days of your request in a clear, commonly used format.</p>
+                
+                <h3>Right to Rectification (Article 16)</h3>
+                <p>You have the right to request correction of inaccurate or incomplete personal data. We will correct data within 30 days.</p>
+                
+                <h3>Right to Erasure (Article 17)</h3>
+                <p>You have the right to request deletion of your personal data, subject to certain exceptions (such as legal obligations to retain data). We will delete data within 30 days unless there is legitimate reason to retain it.</p>
+                
+                <h3>Right to Restrict Processing (Article 18)</h3>
+                <p>You have the right to request that we restrict how we process your data whilst you contest accuracy, unlawfulness, or other matters.</p>
+                
+                <h3>Right to Data Portability (Article 20)</h3>
+                <p>You have the right to receive your personal data in a structured, commonly used format and to transmit that data to another controller.</p>
+                
+                <h3>Right to Object (Article 21)</h3>
+                <p>You have the right to object to processing on grounds of legitimate interests or for direct marketing purposes. We will cease processing unless we have compelling legitimate grounds.</p>
+                
+                <h3>Rights Related to Automated Decision Making (Article 22)</h3>
+                <p>You have rights regarding decisions made wholly by automated processing. We do not use purely automated decision-making affecting you.</p>
+                
+                <h3>Right to Withdraw Consent</h3>
+                <p>Where processing is based on consent, you can withdraw consent at any time. Withdrawal does not affect the lawfulness of processing before withdrawal.</p>
+                
+                <h3>How to Exercise Your Rights</h3>
+                <p>To exercise any of these rights, please contact us at <span id="dataRightsEmail"></span> or by post at 47 Great Marlborough Street, Soho, London, W1F 7JP. We will respond to your request within 30 days. You may need to provide proof of identity to verify your request.</p>
+            </section>
+
+            <section>
+                <h2>9. Data Security</h2>
+                
+                <p>We take data security seriously and maintain appropriate technical and organisational measures to protect personal data from unauthorised access, alteration, disclosure, or destruction. Security measures include:</p>
+                
+                <ul>
+                    <li>Secure, encrypted data storage systems</li>
+                    <li>Restricted access to personal data on need-to-know basis</li>
+                    <li>Secure communication channels for sensitive data transmission</li>
+                    <li>Regular security reviews and updates</li>
+                    <li>Staff training on data protection and security practices</li>
+                    <li>Incident response procedures for potential security breaches</li>
+                </ul>
+                
+                <p>Whilst we maintain robust security measures, no system is completely secure. We cannot guarantee absolute security of data, but we are committed to maintaining security standards appropriate to the sensitivity of the data we process.</p>
+            </section>
+
+            <section>
+                <h2>10. Data Breaches</h2>
+                
+                <p>If a personal data breach occurs that poses risk to individuals' rights and freedoms, we will notify affected individuals and the Information Commissioner's Office (ICO) as required by UK GDPR. Notification will include information about the breach, likely consequences, and measures we are taking to mitigate harm.</p>
+            </section>
+
+            <section>
+                <h2>11. Cookies and Tracking Technologies</h2>
+                
+                <p>Our website uses cookies to provide functionality and improve user experience. For detailed information about cookies we use, their purposes, and how to manage cookie preferences, please see our Cookie Policy.</p>
+            </section>
+
+            <section>
+                <h2>12. Changes to This Privacy Policy</h2>
+                
+                <p>We may update this Privacy Policy to reflect changes in our practices, technology, or legal requirements. Material changes will be notified to you by posting the updated policy on our website with a new effective date. Your continued use of our website after changes indicates acceptance of the updated policy.</p>
+            </section>
+
+            <section>
+                <h2>13. Contact Information</h2>
+                
+                <h3>Data Protection Queries</h3>
+                <p>For questions about our privacy practices or to exercise your data rights, please contact:</p>
+                
+                <div class="legal-notice">
+                    <p><strong>Harrison Brand Experts Ltd</strong></p>
+                    <p>Data Protection Contact</p>
+                    <p id="dpContactAddress"></p>
+                    <p>Email: <span id="dpEmail"></span></p>
+                    <p>Phone: <span id="dpPhone"></span></p>
+                </div>
+                
+                <h3>Supervisory Authority</h3>
+                <p>You have the right to lodge a complaint with the Information Commissioner's Office (ICO) if you believe we have breached your data protection rights. You can contact the ICO at:</p>
+                
+                <div class="legal-notice">
+                    <p><strong>Information Commissioner's Office</strong></p>
+                    <p>Water Lane, Walsall, WS2 9NF</p>
+                    <p>Phone: 0303 123 1113</p>
+                    <p>Website: www.ico.org.uk</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>14. Related Policies</h2>
+                
+                <p>This Privacy Policy should be read in conjunction with our other policies:</p>
+                
+                <ul>
+                    <li><a href="cookie-policy.html" style="color: #F47A2A; text-decoration: underline;">Cookie Policy</a> - Information about cookies and tracking technologies used on our website</li>
+                    <li><a href="terms-conditions.html" style="color: #F47A2A; text-decoration: underline;">Terms and Conditions</a> - General terms governing use of our website and services</li>
+                    <li><a href="legal-notice.html" style="color: #F47A2A; text-decoration: underline;">Legal Notice</a> - Legal information about our business</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="legal-notice.html">Legal Notice</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-conditions.html">Terms and Conditions</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <a href="services.html">All Services</a>
+                    <a href="services.html#traffic-management">Traffic Management</a>
+                    <a href="services.html#transportation-planning">Transportation Planning</a>
+                    <a href="services.html#compliance">Compliance Advisory</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="contact.html">Contact Form</a>
+                    <a href="faq.html">FAQ</a>
+                    <p id="footerPhone" style="color: #F47A2A; margin-top: 10px;"></p>
+                    <p id="footerEmail" style="color: #F47A2A;"></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2019-2026 Harrison Brand Experts Ltd. All rights reserved. Registered in England and Wales. Company Registration Number: 13142857.</p>
+                <p style="margin-top: 10px;">This website is operated in full compliance with UK GDPR and applicable UK business regulations.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script>
+        document.getElementById('headerPhone').textContent = CONFIG.businessPhone;
+        document.getElementById('privacyEmail').textContent = CONFIG.businessEmail;
+        document.getElementById('privacyPhone').textContent = CONFIG.businessPhone;
+        document.getElementById('dataRightsEmail').textContent = CONFIG.businessEmail;
+        document.getElementById('dpContactAddress').textContent = CONFIG.businessAddress;
+        document.getElementById('dpEmail').textContent = CONFIG.businessEmail;
+        document.getElementById('dpPhone').textContent = CONFIG.businessPhone;
+        document.getElementById('footerPhone').textContent = 'Phone: ' + CONFIG.businessPhone;
+        document.getElementById('footerEmail').textContent = 'Email: ' + CONFIG.businessEmail;
+    </script>
+</body>
+</html>

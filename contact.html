@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Harrison Brand Experts Ltd - Get in touch with our team">
+    <meta name="keywords" content="contact, inquiry, traffic experts, London">
+    <meta name="author" content="Harrison Brand Experts Ltd">
+    <title>Contact Us - Harrison Brand Experts Ltd</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #0F1E2E;
+            background-color: #FFFFFF;
+        }
+        
+        header {
+            background-color: #0F1E2E;
+            color: #FFFFFF;
+            padding: 20px 0;
+            border-bottom: 3px solid #F47A2A;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            height: 50px;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        
+        .logo-img {
+            max-height: 50px;
+            max-width: 250px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+        }
+        
+        nav {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        nav a:hover {
+            color: #F47A2A;
+        }
+        
+        nav a.active {
+            color: #F47A2A;
+            border-bottom: 2px solid #F47A2A;
+            padding-bottom: 5px;
+        }
+        
+        .phone-header {
+            color: #F47A2A;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        main {
+            min-height: 100vh;
+            padding: 60px 0;
+        }
+        
+        section {
+            margin-bottom: 80px;
+            padding: 40px 0;
+            border-bottom: 1px solid #E0E0E0;
+        }
+        
+        section:last-child {
+            border-bottom: none;
+        }
+        
+        h1 {
+            font-size: 42px;
+            margin-bottom: 30px;
+            color: #0F1E2E;
+            line-height: 1.3;
+        }
+        
+        h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #0F1E2E;
+            border-left: 4px solid #F47A2A;
+            padding-left: 15px;
+        }
+        
+        h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #0F1E2E;
+            margin-top: 25px;
+        }
+        
+        p {
+            margin-bottom: 18px;
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333333;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            margin: 30px 0;
+        }
+        
+        .contact-item {
+            background-color: #F5F5F5;
+            padding: 30px;
+            border-left: 4px solid #F47A2A;
+        }
+        
+        .contact-item h3 {
+            margin-top: 0;
+            color: #0F1E2E;
+        }
+        
+        .contact-item p {
+            margin-bottom: 8px;
+        }
+        
+        .contact-info-highlight {
+            background-color: #F5F5F5;
+            padding: 30px;
+            border-left: 4px solid #F47A2A;
+            margin: 30px 0;
+        }
+        
+        .contact-info-highlight p {
+            margin-bottom: 12px;
+        }
+        
+        form {
+            background-color: #F5F5F5;
+            padding: 30px;
+            border-left: 4px solid #F47A2A;
+            margin: 30px 0;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #0F1E2E;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #E0E0E0;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 14px;
+            color: #333333;
+        }
+        
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: #F47A2A;
+            box-shadow: 0 0 0 3px rgba(244, 122, 42, 0.1);
+        }
+        
+        button {
+            background-color: #F47A2A;
+            color: #FFFFFF;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+        
+        button:hover {
+            background-color: #0F1E2E;
+        }
+        
+        .response-time {
+            background-color: #F5F5F5;
+            padding: 20px;
+            margin-top: 20px;
+            border-left: 4px solid #F47A2A;
+            font-size: 14px;
+        }
+        
+        footer {
+            background-color: #0F1E2E;
+            color: #FFFFFF;
+            padding: 50px 0 20px 0;
+            margin-top: 80px;
+            border-top: 3px solid #F47A2A;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid #333333;
+        }
+        
+        .footer-section h3 {
+            color: #F47A2A;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        
+        .footer-section a {
+            color: #FFFFFF;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section a:hover {
+            color: #F47A2A;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            font-size: 13px;
+            color: #999999;
+        }
+        
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            h1 {
+                font-size: 32px;
+            }
+            
+            h2 {
+                font-size: 24px;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">HARRISON TRAFFIC EXPERTS</div>
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html">Services</a>
+                    <a href="contact.html" class="active">Contact</a>
+                    <a href="faq.html">FAQ</a>
+                    <span class="phone-header" id="headerPhone"></span>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Introduction -->
+            <section>
+                <h1>Contact Harrison Brand Experts Ltd</h1>
+                <p>We would welcome the opportunity to discuss your traffic management or transportation consulting requirements. Our team is available to answer queries, discuss your specific needs, and provide information about how we can assist your organisation.</p>
+                
+                <p>Please contact us using any of the methods below. We are committed to responding to all enquiries professionally and promptly.</p>
+            </section>
+
+            <!-- Contact Information -->
+            <section>
+                <h2>Contact Information</h2>
+                
+                <div class="contact-info-highlight">
+                    <h3>Primary Contact Details</h3>
+                    <p><strong>Business Name:</strong> Harrison Brand Experts Ltd</p>
+                    <p><strong>Registered Address:</strong> <span id="contactAddress"></span></p>
+                    <p><strong>Phone:</strong> <span id="contactPhone"></span></p>
+                    <p><strong>Email:</strong> <span id="contactEmail"></span></p>
+                    <p><strong>Company Registration:</strong> 13142857 (England and Wales)</p>
+                    <p><strong>Website:</strong> trafficexperts.co.uk</p>
+                </div>
+                
+                <h3>Office Location</h3>
+                <p>Our office is located in central London in the heart of Soho, providing convenient access for clients visiting in person. The office location puts us at the centre of one of London's most complex traffic management environments, which has shaped our operational expertise and understanding of real-world traffic challenges.</p>
+            </section>
+
+            <!-- Business Hours -->
+            <section>
+                <h2>Business Hours and Response Times</h2>
+                
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <h3>Standard Business Hours</h3>
+                        <p><strong>Monday to Friday:</strong> 08:00 - 18:00</p>
+                        <p><strong>Saturday:</strong> Closed</p>
+                        <p><strong>Sunday:</strong> Closed</p>
+                        <p><strong>Bank Holidays:</strong> Closed</p>
+                        <p style="margin-top: 15px; font-size: 14px; color: #666;">All times are London time (GMT/BST as applicable)</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>Response Times</h3>
+                        <p><strong>Email Enquiries:</strong> We aim to respond to email enquiries within 2 business hours during office hours</p>
+                        <p><strong>Telephone Enquiries:</strong> We aim to answer telephone calls within 3 rings</p>
+                        <p><strong>Out of Hours:</strong> Messages left outside business hours will be responded to when the office reopens</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Methods -->
+            <section>
+                <h2>Ways to Contact Us</h2>
+                
+                <h3>Telephone</h3>
+                <p>For immediate enquiries or discussions requiring a real-time conversation, please call us during business hours. You will be connected with a member of our team who can discuss your requirements and provide immediate guidance.</p>
+                <p style="font-size: 18px; font-weight: bold; color: #F47A2A; margin-top: 15px;"><span id="phoneLarge"></span></p>
+                
+                <h3>Email</h3>
+                <p>For detailed enquiries or to provide background information about your requirements, please email us. Email allows you to provide comprehensive details that help us understand your needs and prepare a thorough response. Email communications are appropriate when you require a documented record of the conversation.</p>
+                <p style="font-size: 16px; font-weight: bold; margin-top: 15px;">Email: <span id="emailLarge"></span></p>
+                
+                <h3>Contact Form</h3>
+                <p>You can also use the contact form below to send us an enquiry. Please provide as much detail as possible about your requirements so we can respond effectively.</p>
+            </section>
+
+            <!-- Contact Form -->
+            <section>
+                <h2>Enquiry Form</h2>
+                <p>Please complete the form below to send us an enquiry. All fields marked with an asterisk (*) are required. We will use the information you provide to respond to your enquiry and discuss how we can assist your organisation.</p>
+                
+                <form method="POST" action="">
+                    <div style="margin-bottom: 20px;">
+                        <label for="organisation">Organisation Name *</label>
+                        <input type="text" id="organisation" name="organisation" required>
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label for="contact_name">Your Name *</label>
+                        <input type="text" id="contact_name" name="contact_name" required>
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label for="job_title">Job Title</label>
+                        <input type="text" id="job_title" name="job_title">
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label for="phone">Telephone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label for="service_interest">Service of Interest *</label>
+                        <select id="service_interest" name="service_interest" required>
+                            <option value="">Please select</option>
+                            <option value="traffic_management">Traffic Management Strategy</option>
+                            <option value="transportation_planning">Transportation Planning</option>
+                            <option value="data_analysis">Traffic Data Analysis</option>
+                            <option value="compliance">Compliance Advisory</option>
+                            <option value="operational_assessment">Operational Assessment</option>
+                            <option value="stakeholder_engagement">Stakeholder Engagement</option>
+                            <option value="other">Other Service</option>
+                            <option value="general">General Enquiry</option>
+                        </select>
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required placeholder="Please describe your enquiry in detail. The more information you provide, the better we can assist you."></textarea>
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label for="budget">Estimated Project Budget (Optional)</label>
+                        <select id="budget" name="budget">
+                            <option value="">Not specified</option>
+                            <option value="under_5k">Under £5,000</option>
+                            <option value="5k_10k">£5,000 - £10,000</option>
+                            <option value="10k_25k">£10,000 - £25,000</option>
+                            <option value="25k_50k">£25,000 - £50,000</option>
+                            <option value="50k_plus">Over £50,000</option>
+                        </select>
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <label for="timeline">Project Timeline *</label>
+                        <select id="timeline" name="timeline" required>
+                            <option value="">Please select</option>
+                            <option value="immediate">Immediate (within 4 weeks)</option>
+                            <option value="short_term">Short term (within 3 months)</option>
+                            <option value="medium_term">Medium term (3-6 months)</option>
+                            <option value="long_term">Long term (6+ months)</option>
+                            <option value="tbd">To be determined</option>
+                        </select>
+                    </div>
+                    
+                    <div style="margin-bottom: 20px;">
+                        <input type="checkbox" id="privacy_accept" name="privacy_accept" required>
+                        <label for="privacy_accept" style="display: inline; margin-bottom: 0;">I confirm I have read and accept the <a href="privacy-policy.html" style="color: #F47A2A; text-decoration: underline;">Privacy Policy</a> and consent to my information being used to respond to this enquiry *</label>
+                    </div>
+                    
+                    <button type="submit">Submit Enquiry</button>
+                    
+                    <div class="response-time">
+                        <p><strong>What happens next?</strong> Your enquiry has been received and will be reviewed by our team. We aim to provide an initial response within 2 business hours during office hours. If your enquiry is complex, we may request additional information before providing a detailed response.</p>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Additional Information -->
+            <section>
+                <h2>Additional Ways to Engage With Us</h2>
+                
+                <h3>Initial Consultation</h3>
+                <p>We offer confidential initial consultations at no charge. During an initial consultation, we listen to your requirements, discuss your operational context, and assess the scope of work you may require. This consultation helps us understand whether our services are appropriate for your needs and allows you to get to know our approach and expertise before committing to a full engagement.</p>
+                
+                <h3>Professional References</h3>
+                <p>If you would like to discuss our services with organisations we have previously worked with, we are happy to provide professional references. References are provided confidentially and only with the prior consent of the organisations involved.</p>
+                
+                <h3>Meeting in Person</h3>
+                <p>We are happy to arrange meetings in person at our London office or at your location if more convenient. In-person meetings allow for more detailed discussion of your requirements and allow us to better understand your operational context.</p>
+                
+                <h3>Ongoing Advisory Relationships</h3>
+                <p>Many of our clients engage us on an ongoing advisory basis, where they have access to our team to discuss evolving traffic management and transportation questions as they arise. We can discuss how an ongoing advisory relationship might work for your organisation.</p>
+            </section>
+
+            <!-- Enquiry Handling -->
+            <section>
+                <h2>How We Handle Your Enquiry</h2>
+                
+                <h3>Processing Your Information</h3>
+                <p>Any information you provide in an enquiry is treated as confidential and is processed in accordance with our Privacy Policy. We will use the information you provide only to respond to your enquiry and to discuss how we might assist your organisation. We will not share your information with third parties without your explicit consent.</p>
+                
+                <h3>Communication</h3>
+                <p>Once we receive your enquiry, we will review it and contact you using the contact details you have provided. If we need additional information to understand your requirements, we will ask for that information. If we believe another organisation might be better positioned to help you, we will let you know and provide suggestions if appropriate.</p>
+                
+                <h3>Proposal Development</h3>
+                <p>If your enquiry relates to a specific project, we will develop a detailed proposal outlining our proposed approach, timeline, deliverables, and costs. You are under no obligation to accept any proposal. We welcome discussion and questions about any proposal before you decide whether to proceed.</p>
+                
+                <h3>Next Steps</h3>
+                <p>Once we have discussed your requirements and you have accepted a proposal, we will establish clear communication protocols, develop a project plan, and begin work. We maintain regular contact with clients throughout engagements to ensure that work remains aligned with your requirements.</p>
+            </section>
+
+            <!-- Map Note -->
+            <section>
+                <h2>Finding Our Office</h2>
+                <p>Our office is located in the heart of Soho in central London. The address is:</p>
+                
+                <div class="contact-info-highlight">
+                    <p><strong>Harrison Brand Experts Ltd</strong></p>
+                    <p id="mapAddress"></p>
+                    <p style="margin-top: 15px; font-size: 14px;">The office is within a 5-minute walk of Oxford Circus and Tottenham Court Road Underground Stations, and within walking distance of Piccadilly Circus Station. The area has excellent public transport connections and is accessible by London Underground, bus, and rail services.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="legal-notice.html">Legal Notice</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-conditions.html">Terms and Conditions</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <a href="services.html">All Services</a>
+                    <a href="services.html#traffic-management">Traffic Management</a>
+                    <a href="services.html#transportation-planning">Transportation Planning</a>
+                    <a href="services.html#compliance">Compliance Advisory</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="contact.html">Contact Form</a>
+                    <a href="faq.html">FAQ</a>
+                    <p id="footerPhone" style="color: #F47A2A; margin-top: 10px;"></p>
+                    <p id="footerEmail" style="color: #F47A2A;"></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2019-2026 Harrison Brand Experts Ltd. All rights reserved. Registered in England and Wales. Company Registration Number: 13142857.</p>
+                <p style="margin-top: 10px;">This website is operated in full compliance with UK GDPR and applicable UK business regulations.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script>
+        document.getElementById('headerPhone').textContent = CONFIG.businessPhone;
+        document.getElementById('contactAddress').textContent = CONFIG.businessAddress;
+        document.getElementById('contactPhone').textContent = CONFIG.businessPhone;
+        document.getElementById('contactEmail').textContent = CONFIG.businessEmail;
+        document.getElementById('phoneLarge').textContent = CONFIG.businessPhone;
+        document.getElementById('emailLarge').textContent = CONFIG.businessEmail;
+        document.getElementById('mapAddress').textContent = CONFIG.businessAddress;
+        document.getElementById('footerPhone').textContent = 'Phone: ' + CONFIG.businessPhone;
+        document.getElementById('footerEmail').textContent = 'Email: ' + CONFIG.businessEmail;
+    </script>
+</body>
+</html>

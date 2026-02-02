@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Services - Harrison Brand Experts Ltd - Professional brand strategy and digital marketing consulting">
+    <meta name="keywords" content="services, brand strategy, digital marketing, consulting, UK, branding">
+    <meta name="author" content="Harrison Brand Experts Ltd">
+    <title>Services - Harrison Brand Experts Ltd</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #0F1E2E;
+            background-color: #FFFFFF;
+        }
+        
+        header {
+            background-color: #0F1E2E;
+            color: #FFFFFF;
+            padding: 20px 0;
+            border-bottom: 3px solid #F47A2A;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            height: 50px;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        
+        .logo-img {
+            max-height: 50px;
+            max-width: 250px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+        }
+        
+        nav {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        nav a:hover {
+            color: #F47A2A;
+        }
+        
+        nav a.active {
+            color: #F47A2A;
+            border-bottom: 2px solid #F47A2A;
+            padding-bottom: 5px;
+        }
+        
+        .phone-header {
+            color: #F47A2A;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        
+        main {
+            min-height: 100vh;
+            padding: 60px 0;
+        }
+        
+        section {
+            margin-bottom: 80px;
+            padding: 40px 0;
+            border-bottom: 1px solid #E0E0E0;
+        }
+        
+        section:last-child {
+            border-bottom: none;
+        }
+        
+        h1 {
+            font-size: 42px;
+            margin-bottom: 30px;
+            color: #0F1E2E;
+            line-height: 1.3;
+        }
+        
+        h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #0F1E2E;
+            border-left: 4px solid #F47A2A;
+            padding-left: 15px;
+        }
+        
+        h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #0F1E2E;
+            margin-top: 25px;
+        }
+        
+        p {
+            margin-bottom: 18px;
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333333;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 18px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            line-height: 1.8;
+            color: #333333;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #F47A2A;
+            color: #FFFFFF;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            margin-top: 20px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .cta-button:hover {
+            background-color: #0F1E2E;
+        }
+        
+        .highlight {
+            background-color: #F5F5F5;
+            padding: 30px;
+            border-left: 4px solid #F47A2A;
+            margin: 30px 0;
+        }
+        
+        .service-box {
+            background-color: #F5F5F5;
+            padding: 30px;
+            margin: 25px 0;
+            border-left: 4px solid #F47A2A;
+        }
+        
+        .service-box h3 {
+            margin-top: 0;
+            color: #0F1E2E;
+        }
+        
+        footer {
+            background-color: #0F1E2E;
+            color: #FFFFFF;
+            padding: 50px 0 20px 0;
+            margin-top: 80px;
+            border-top: 3px solid #F47A2A;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid #333333;
+        }
+        
+        .footer-section h3 {
+            color: #F47A2A;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        
+        .footer-section a {
+            color: #FFFFFF;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section a:hover {
+            color: #F47A2A;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            font-size: 13px;
+            color: #999999;
+        }
+        
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            h1 {
+                font-size: 32px;
+            }
+            
+            h2 {
+                font-size: 24px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo"><img src="logo.png" alt="Harrison Brand Experts Ltd" class="logo-img"></div>
+                <nav>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="services.html" class="active">Services</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="faq.html">FAQ</a>
+                    <span class="phone-header" id="headerPhone"></span>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- Introduction -->
+            <section>
+                <h1>Professional Brand Strategy and Digital Marketing Consulting Services</h1>
+                <p>Harrison Brand Experts Ltd offers a comprehensive range of professional services designed to help organisations build stronger brands, develop effective digital marketing strategies, and achieve their business objectives through strategic brand management. Our service portfolio has been developed based on extensive professional experience across diverse sectors and organisational contexts. Each service is delivered to professional standards with a focus on delivering practical, implementable solutions that create real business value.</p>
+                
+                <p>All services are delivered on the basis of clearly defined scope, transparent timelines, and fixed or estimated costs. We work collaboratively with our clients to understand their specific requirements, challenges, and business objectives, and tailor our service delivery to their organisational capabilities and financial constraints.</p>
+            </section>
+
+            <!-- Service 1: Brand Strategy Development -->
+            <section id="brand-strategy">
+                <h2>Brand Strategy Development</h2>
+                
+                <h3>Overview</h3>
+                <p>Many organisations lack a coherent, integrated brand strategy aligned with their business objectives and market position. Our brand strategy development service helps organisations define and articulate their brand positioning, develop brand architecture, and establish strategic brand direction aligned with business goals.</p>
+                
+                <p>This service is appropriate for organisations seeking to strengthen their market positioning, organisations undergoing rebranding or repositioning, or organisations building brands for new products or services.</p>
+                
+                <h3>What This Service Includes</h3>
+                <p>Our brand strategy development service typically includes:</p>
+                
+                <ul>
+                    <li><strong>Brand Audit and Current State Analysis:</strong> Comprehensive assessment of current brand perception, brand architecture, brand messaging, and brand positioning in the market</li>
+                    <li><strong>Competitive Landscape Analysis:</strong> Analysis of competitive positioning, competitive brand strategies, and market opportunities</li>
+                    <li><strong>Customer and Stakeholder Research:</strong> Research to understand customer perceptions, customer needs, stakeholder views, and target audience insights</li>
+                    <li><strong>Brand Vision and Positioning:</strong> Development of brand vision, brand purpose, brand positioning statement, and strategic brand direction</li>
+                    <li><strong>Brand Architecture:</strong> Definition of brand architecture and portfolio strategy (if multiple brands)</li>
+                    <li><strong>Brand Messaging and Personality:</strong> Development of brand messaging frameworks, brand values, and brand personality definition</li>
+                    <li><strong>Implementation Roadmap:</strong> Detailed roadmap for implementing brand strategy including channel strategy and communication priorities</li>
+                </ul>
+                
+                <h3>Deliverables</h3>
+                <p>Key deliverables typically include a comprehensive brand strategy document, brand positioning statement, brand architecture framework, brand messaging frameworks, and implementation roadmap with channel strategy recommendations.</p>
+                
+                <h3>Who Should Consider This Service</h3>
+                <p>This service is appropriate for:</p>
+                <ul>
+                    <li>Commercial enterprises seeking to strengthen brand positioning</li>
+                    <li>Organisations planning rebranding or market repositioning</li>
+                    <li>Startup companies building brands for new products or services</li>
+                    <li>Multi-brand organisations seeking portfolio strategy clarity</li>
+                    <li>Organisations seeking competitive differentiation</li>
+                </ul>
+            </section>
+
+            <!-- Service 2: Digital Marketing Strategy -->
+            <section id="digital-marketing">
+                <h2>Digital Marketing Strategy Development</h2>
+                
+                <h3>Overview</h3>
+                <p>Digital channels present significant opportunities for reaching customers and building brand presence, but many organisations lack coherent digital marketing strategies. Our digital marketing strategy service helps organisations develop integrated strategies across digital channels aligned with business objectives.</p>
+                
+                <h3>Service Scope</h3>
+                <p>Our digital marketing strategy service includes:</p>
+                
+                <ul>
+                    <li><strong>Digital Landscape Analysis:</strong> Assessment of current digital presence, digital touchpoints, and digital channel effectiveness</li>
+                    <li><strong>Customer Journey Mapping:</strong> Mapping of customer digital journey and identification of key digital touchpoints</li>
+                    <li><strong>Channel Strategy:</strong> Development of strategic approach to key digital channels including website, social media, email, search, and digital advertising</li>
+                    <li><strong>Content Strategy:</strong> Development of content strategy aligned with customer needs and business objectives</li>
+                    <li><strong>Technology and Tools Assessment:</strong> Assessment of technology infrastructure and recommendations for tools and platforms</li>
+                    <li><strong>Performance Metrics and Analytics:</strong> Development of metrics and analytics strategy for measuring digital marketing effectiveness</li>
+                    <li><strong>Implementation Roadmap:</strong> Detailed implementation plan with phasing and priorities</li>
+                    <li><strong>Budget and Resource Recommendations:</strong> Guidance on resource and budget allocation across channels</li>
+                </ul>
+                
+                <h3>Typical Project Duration</h3>
+                <p>Digital marketing strategy projects typically require 8-12 weeks depending on complexity and the breadth of channels being addressed. Projects may be shorter for focused channel-specific strategies or longer for comprehensive multi-channel approaches.</p>
+                
+                <h3>Who Should Consider This Service</h3>
+                <p>This service is appropriate for:</p>
+                <ul>
+                    <li>Organisations seeking to develop integrated digital marketing strategies</li>
+                    <li>B2B and B2C organisations planning digital transformation</li>
+                    <li>Organisations looking to improve digital marketing effectiveness</li>
+                    <li>Organisations seeking independent guidance on digital channel priorities</li>
+                    <li>Organisations planning significant digital marketing investment</li>
+                </ul>
+            </section>
+
+            <!-- Service 3: Brand Communications Strategy -->
+            <section id="communications">
+                <h2>Brand Communications Strategy and Messaging</h2>
+                
+                <h3>Overview</h3>
+                <p>Clear, compelling brand communications are essential for building strong brands and connecting with audiences. Our brand communications service helps organisations develop effective brand messaging, communications strategies, and content approaches that resonate with target audiences.</p>
+                
+                <h3>Service Includes</h3>
+                <p>Our communications strategy service includes:</p>
+                
+                <ul>
+                    <li><strong>Audience Analysis:</strong> Deep understanding of target audiences, audience needs, and audience communication preferences</li>
+                    <li><strong>Messaging Framework:</strong> Development of clear, compelling brand messaging frameworks and key message definition</li>
+                    <li><strong>Tone and Voice:</strong> Definition of brand tone and voice to ensure consistent, authentic communications</li>
+                    <li><strong>Content Strategy:</strong> Development of content strategy across channels aligned with audience needs and business objectives</li>
+                    <li><strong>Communications Channel Strategy:</strong> Strategy for deploying communications across channels including website, social media, email, PR, and other channels</li>
+                    <li><strong>Crisis Communications Planning:</strong> Guidance on crisis communications preparation and response protocols</li>
+                    <li><strong>Stakeholder Communication:</strong> Strategies for communicating with internal stakeholders, customers, partners, and other key audiences</li>
+                    <li><strong>Content Development Support:</strong> Guidance on developing content aligned with communications strategy</li>
+                </ul>
+                
+                <h3>Deliverables</h3>
+                <p>Key deliverables typically include messaging frameworks, brand voice and tone guidelines, content strategy document, channel-specific communication guidelines, and sample content templates.</p>
+                
+                <h3>Who Should Consider This Service</h3>
+                <p>This service is appropriate for:</p>
+                <ul>
+                    <li>Organisations seeking to strengthen brand communications</li>
+                    <li>Professional services firms developing client-facing communications</li>
+                    <li>B2B organisations improving business communications</li>
+                    <li>Organisations undergoing rebranding requiring new messaging</li>
+                    <li>Organisations seeking consistent communications across channels</li>
+                </ul>
+            </section>
+
+            <!-- Service 4: Market and Competitive Analysis -->
+            <section>
+                <h2>Market and Competitive Analysis</h2>
+                
+                <h3>Overview</h3>
+                <p>Understanding market conditions, competitive positioning, and customer needs is essential for effective brand and marketing strategy. Our market analysis service provides deep insights into market dynamics, competitive landscape, and market opportunities.</p>
+                
+                <h3>Analysis Services</h3>
+                <p>Our market analysis services include:</p>
+                
+                <ul>
+                    <li><strong>Market Size and Growth Analysis:</strong> Assessment of market size, growth trends, and market dynamics</li>
+                    <li><strong>Competitive Landscape Analysis:</strong> Comprehensive analysis of competitive positioning, competitive strategies, and competitive differentiation</li>
+                    <li><strong>Competitive Brand Positioning:</strong> Analysis of how competitors position their brands and competitive brand strengths and weaknesses</li>
+                    <li><strong>Customer Segmentation:</strong> Definition of customer segments and analysis of segment characteristics and needs</li>
+                    <li><strong>Customer Needs Analysis:</strong> Deep understanding of customer needs, pain points, and decision-making criteria</li>
+                    <li><strong>Market Opportunities:</strong> Identification of market opportunities and market gaps</li>
+                    <li><strong>Trend Analysis:</strong> Analysis of market trends and implications for brand and marketing strategy</li>
+                    <li><strong>SWOT Analysis:</strong> Comprehensive assessment of organisational strengths, weaknesses, market opportunities, and threats</li>
+                </ul>
+                
+                <h3>Research Methodology</h3>
+                <p>Our analysis is based on combination of secondary research (industry reports, competitive analysis, market data), primary research (surveys, interviews, focus groups), and expert analysis. We customise research approaches to match client requirements and budget constraints.</p>
+                
+                <h3>Who Should Consider This Service</h3>
+                <p>This service is appropriate for:</p>
+                <ul>
+                    <li>Organisations entering new markets</li>
+                    <li>Organisations planning new product or service launches</li>
+                    <li>Organisations seeking competitive advantage understanding</li>
+                    <li>Organisations evaluating market opportunities</li>
+                    <li>Organisations planning strategic business changes</li>
+                </ul>
+            </section>
+
+            <!-- Service 5: Marketing Analytics and Performance -->
+            <section>
+                <h2>Marketing Analytics and Performance Measurement</h2>
+                
+                <h3>Overview</h3>
+                <p>Measuring marketing effectiveness is essential for understanding what works and optimising marketing investment. Our marketing analytics service helps organisations develop measurement strategies, implement analytics approaches, and extract insights from marketing performance data.</p>
+                
+                <h3>Analytics Services</h3>
+                <p>Our marketing analytics services include:</p>
+                
+                <ul>
+                    <li><strong>Analytics Strategy Development:</strong> Development of measurement frameworks and key performance indicator definition</li>
+                    <li><strong>Analytics Implementation:</strong> Support for implementing analytics tools and tracking systems</li>
+                    <li><strong>Marketing ROI Analysis:</strong> Analysis of return on marketing investment and cost per acquisition</li>
+                    <li><strong>Channel Performance Analysis:</strong> Assessment of performance across different marketing channels</li>
+                    <li><strong>Campaign Performance Analysis:</strong> Analysis of specific campaign effectiveness and campaign optimisation recommendations</li>
+                    <li><strong>Customer Acquisition Analysis:</strong> Analysis of customer acquisition costs and customer acquisition channels</li>
+                    <li><strong>Retention and Loyalty Analysis:</strong> Analysis of customer retention, repeat purchase rates, and customer lifetime value</li>
+                    <li><strong>Dashboard Development:</strong> Development of performance dashboards and reporting systems</li>
+                    <li><strong>Data-Driven Recommendations:</strong> Analysis-based recommendations for marketing optimisation</li>
+                </ul>
+                
+                <h3>Tools and Technology</h3>
+                <p>We work with range of analytics tools and platforms depending on client requirements including Google Analytics, marketing automation platforms, CRM systems, and custom analytics solutions. We provide guidance on tool selection and implementation.</p>
+                
+                <h3>Who Should Consider This Service</h3>
+                <p>This service is appropriate for:</p>
+                <ul>
+                    <li>Organisations with significant marketing spend requiring ROI measurement</li>
+                    <li>Organisations implementing new marketing channels</li>
+                    <li>Organisations seeking to improve marketing effectiveness</li>
+                    <li>Data-driven organisations requiring advanced analytics</li>
+                    <li>Organisations planning marketing optimisation initiatives</li>
+                </ul>
+            </section>
+
+            <!-- Service 6: Digital Channel Strategy -->
+            <section>
+                <h2>Strategic Guidance on Digital Channels</h2>
+                
+                <h3>Overview</h3>
+                <p>Different digital channels have different characteristics, audiences, and strategic applications. Our digital channel services help organisations develop effective strategies for specific channels and optimise their digital channel mix.</p>
+                
+                <h3>Channel Services</h3>
+                <p>We provide strategic guidance on key digital channels including:</p>
+                
+                <ul>
+                    <li><strong>Website Strategy:</strong> Development of website strategies covering user experience, content, functionality, and technical requirements</li>
+                    <li><strong>Social Media Strategy:</strong> Development of social media strategies for different platforms with content, community management, and measurement approaches</li>
+                    <li><strong>Email Marketing Strategy:</strong> Development of email marketing strategies including segmentation, personalization, and campaign approaches</li>
+                    <li><strong>Search Marketing Strategy:</strong> Guidance on search engine optimization and search advertising strategies</li>
+                    <li><strong>Digital Advertising Strategy:</strong> Development of strategies for digital advertising across channels including display, social, video, and programmatic</li>
+                    <li><strong>Content Marketing Strategy:</strong> Development of content marketing strategies including blog, video, podcasts, and other content formats</li>
+                    <li><strong>Marketing Automation:</strong> Guidance on marketing automation platforms and automation strategy</li>
+                </ul>
+                
+                <h3>Deliverables</h3>
+                <p>Channel strategy services typically produce detailed channel strategy documents, implementation recommendations, content templates, and measurement framework guidance.</p>
+                
+                <h3>Who Should Consider This Service</h3>
+                <p>This service is appropriate for:</p>
+                <ul>
+                    <li>Organisations planning new digital channel initiatives</li>
+                    <li>Organisations seeking to improve specific channel performance</li>
+                    <li>Organisations evaluating digital channel investment</li>
+                    <li>Organisations building digital capabilities</li>
+                    <li>Organisations optimising digital channel mix</li>
+                </ul>
+            </section>
+
+            <!-- Service Process -->
+            <section>
+                <h2>Our Service Delivery Process</h2>
+                
+                <h3>Initial Consultation</h3>
+                <p>Every engagement begins with a detailed initial consultation where we listen carefully to your requirements, understand your business objectives, and assess the scope of work required. This consultation is typically provided at no charge and helps us develop an accurate understanding of your needs and opportunities.</p>
+                
+                <h3>Proposal Development</h3>
+                <p>Based on the initial consultation, we develop a detailed proposal outlining the scope of work, methodology, timeline, deliverables, and costs. Proposals are transparent and clearly specify what is included, and importantly, what is not included in the defined scope.</p>
+                
+                <h3>Project Planning and Execution</h3>
+                <p>Once a proposal is accepted, we develop a detailed project plan, establish clear communication protocols, and begin work. We maintain regular contact with clients, provide progress updates, and ensure that work remains aligned with your requirements as circumstances evolve.</p>
+                
+                <h3>Quality Assurance</h3>
+                <p>All deliverables are subject to quality assurance review before delivery. We ensure that reports are accurate, professionally presented, and address all aspects of the defined scope. We welcome feedback and are committed to delivering work that meets your expectations.</p>
+                
+                <h3>Delivery and Support</h3>
+                <p>Deliverables are presented in professional formats appropriate for your decision-making processes. We provide presentations, detailed documentation, and supporting materials. Following delivery, we remain available to clarify findings, answer questions, and provide guidance on implementation.</p>
+            </section>
+
+            <!-- Exclusions -->
+            <section>
+                <h2>Service Exclusions and Scope Limitations</h2>
+                
+                <h3>Services We Do Not Provide</h3>
+                <p>While our service portfolio is broad, we do not provide the following services:</p>
+                
+                <ul>
+                    <li>Advertising production or creative design services – we provide strategic guidance but do not produce advertising or design work</li>
+                    <li>Website development or technical implementation – we provide strategy guidance but do not undertake technical development</li>
+                    <li>Digital marketing execution or management – we provide strategy and advisory support but do not assume ongoing marketing operations</li>
+                    <li>Public relations or media relations services</li>
+                    <li>Legal advice or legal services</li>
+                    <li>Accounting or financial advice outside marketing ROI context</li>
+                </ul>
+                
+                <h3>Scope Limitations</h3>
+                <p>Our services are scoped to strategic consulting. This means:</p>
+                
+                <ul>
+                    <li>We provide advice and recommendations; clients make final decisions about implementation</li>
+                    <li>We work with available data; recommendations are limited by data quality and availability</li>
+                    <li>We cannot guarantee specific business results; we provide professional expertise to inform decision-making</li>
+                    <li>Work is conducted within the geographic scope specified</li>
+                    <li>Services are subject to applicable legal constraints and professional standards</li>
+                </ul>
+            </section>
+
+            <!-- Quality Standards -->
+            <section>
+                <h2>Quality Standards and Professional Assurance</h2>
+                
+                <h3>Professional Standards</h3>
+                <p>All our work is conducted in accordance with professional standards for brand strategy and marketing consulting. Our team is experienced and maintains continuing professional development to stay current with best practice approaches and marketing developments.</p>
+                
+                <h3>Quality Assurance</h3>
+                <p>We maintain rigorous quality assurance processes. All deliverables are reviewed for accuracy, completeness, and professional quality before delivery. We welcome client feedback on quality and are committed to continuous improvement in our service delivery.</p>
+                
+                <h3>Transparency and Accountability</h3>
+                <p>We are transparent in our work processes and accountable for the advice we provide. If you have concerns about the quality of our work or the appropriateness of our recommendations, we welcome the opportunity to discuss these concerns directly.</p>
+            </section>
+
+            <!-- Getting Started -->
+            <section>
+                <h2>Getting Started With Our Services</h2>
+                <p>If your organisation requires professional brand strategy or digital marketing consulting services, we would welcome the opportunity to discuss your requirements. Contact us to arrange an initial consultation where we will listen to your needs, assess the scope of work required, and discuss how we can best assist your organisation.</p>
+                
+                <a href="contact.html" class="cta-button">Request an Initial Consultation</a>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <a href="about.html">About Us</a>
+                    <a href="legal-notice.html">Legal Notice</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <a href="terms-conditions.html">Terms and Conditions</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <a href="services.html">All Services</a>
+                    <a href="services.html#brand-strategy">Brand Strategy</a>
+                    <a href="services.html#digital-marketing">Digital Marketing</a>
+                    <a href="services.html#communications">Brand Communications</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <a href="contact.html">Contact Form</a>
+                    <a href="faq.html">FAQ</a>
+                    <p id="footerPhone" style="color: #F47A2A; margin-top: 10px;"></p>
+                    <p id="footerEmail" style="color: #F47A2A;"></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2019-2026 Harrison Brand Experts Ltd. All rights reserved. Registered in England and Wales. Company Registration Number: 13142857.</p>
+                <p style="margin-top: 10px;">This website is operated in full compliance with UK GDPR and applicable UK business regulations.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script>
+        document.getElementById('headerPhone').textContent = CONFIG.businessPhone;
+        document.getElementById('footerPhone').textContent = 'Phone: ' + CONFIG.businessPhone;
+        document.getElementById('footerEmail').textContent = 'Email: ' + CONFIG.businessEmail;
+    </script>
+</body>
+</html>
